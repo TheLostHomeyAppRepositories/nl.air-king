@@ -13,5 +13,8 @@
   },
   "1.0.4": {
     "en": "Made the app compatible with firmware versions prior to 12.4.0"
+  },
+  "1.0.5": {
+    "en": "Update dependencies"
   }
 }
